@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Abdul Nafe' | SQL Specialist & Backend Developer</title>
+    <meta name="description" content="Personal portfolio of Muhammad Abdul Nafe', a senior SQL specialist and backend developer (PHP, JavaScript). Specialized in database optimization, high-performance API architectures, and clean database schema design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Noise/Gradients -->
+    <div class="bg-gradient-glow-1"></div>
+    <div class="bg-gradient-glow-2"></div>
+    <div class="bg-grid-overlay"></div>
+
+    <!-- Navigation Header -->
+    <nav class="nav-bar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>M.A.Nafe'<span class="logo-accent"> /&gt;</span>
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Expertise</a></li>
+                <li><a href="#sandbox" class="nav-link">Query Sandbox</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Let's Connect</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">
+                        <span class="badge-dot"></span> SQL & Backend Systems Architect
+                    </div>
+                    <h1 class="hero-title fade-in-delay-1">
+                        Designing High-Performance <span class="text-gradient">Databases & Backend</span> Core logic.
+                    </h1>
+                    <p class="hero-subtitle fade-in-delay-2">
+                        Hi, I'm <strong class="name-highlight">Muhammad Abdul Nafe'</strong>. I specialize in writing complex, highly-optimized SQL queries, designing scalable relational schemas, and developing robust APIs using PHP and JavaScript.
+                    </p>
+                    <div class="hero-actions fade-in-delay-3">
+                        <a href="#sandbox" class="btn btn-primary">Try SQL Sandbox</a>
+                        <a href="#projects" class="btn btn-secondary">View My Work</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-delay-2">
+                    <div class="hero-profile-card">
+                        <div class="hero-profile-frame">
+                            <!-- Note: You can replace this relative path with "profile.jpg" once you copy the photo into the project directory -->
+                            <img src="../../.gemini/antigravity-ide/brain/8ba7c375-880f-4811-b8f9-54240a95596b/media__1782096444376.jpg" alt="Muhammad Abdul Nafe'" class="hero-profile-img">
+                        </div>
+                        <div class="hero-profile-caption">
+                            <h3 class="hero-profile-name">Muhammad Abdul Nafe'</h3>
+                            <p class="hero-profile-role">SQL Specialist & Backend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Database & Code Philosophy</span>
+                    <h2 class="section-title">Performance Over Placeholders</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            A database is the beating heart of any software application. A poorly written query can cripple hardware, no matter how fast your server is. My core philosophy centers on indexing correctly, analyzing execution plans, and structuring backend layers to prevent N+1 queries.
+                        </p>
+                        <p>
+                            With solid experience across backend environments, I translate business requirements into efficient database schemas and clean backend codebases in <strong>PHP (Laravel, Symfony)</strong> and <strong>JavaScript (Node.js, Express)</strong>. I aim to create codebases that are easy to maintain and scale.
+                        </p>
+                        <div class="metrics-row">
+                            <div class="metric-card">
+                                <h3 class="metric-number" id="metric-queries">99.9%</h3>
+                                <p class="metric-label">Uptime Execution SLA</p>
+                            </div>
+                            <div class="metric-card">
+                                <h3 class="metric-number" id="metric-speed">15x</h3>
+                                <p class="metric-label">SQL Optimization Speedup</p>
+                            </div>
+                            <div class="metric-card">
+                                <h3 class="metric-number" id="metric-response">&lt;45ms</h3>
+                                <p class="metric-label">Avg API Latency</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="db-stack-box">
+                            <div class="db-layer layer-app">
+                                <span class="layer-title">Application Layer (JS / PHP)</span>
+                                <div class="layer-details">REST APIs, Async Tasks, ORM Gateway</div>
+                            </div>
+                            <div class="db-connector">
+                                <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2" class="pulse-line">
+                                    <path d="M12 0v40" stroke-dasharray="4 4" />
+                                    <polygon points="12,40 7,32 17,32" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="db-layer layer-db">
+                                <span class="layer-title">SQL Query Engine (Optimized Indexes)</span>
+                                <div class="layer-details">B-Tree Indexes, EXPLAIN ANALYZE, Joins</div>
+                            </div>
+                            <div class="db-connector">
+                                <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2" class="pulse-line">
+                                    <path d="M12 0v40" stroke-dasharray="4 4" />
+                                    <polygon points="12,40 7,32 17,32" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="db-layer layer-hardware">
+                                <span class="layer-title">Physical Storage & Cache (Redis / InnoDB)</span>
+                                <div class="layer-details">Buffer Pool, WAL, ACID Transactions</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Core Capabilities</span>
+                    <h2 class="section-title">My Tech Stack & Expertise</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- SQL Card -->
+                    <div class="skill-card card-glow-emerald">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                            </svg>
+                        </div>
+                        <h3>SQL & Databases</h3>
+                        <p>Designing optimized relational databases with PostgreSQL, MySQL, and SQLite. Expert at index optimization, writing window functions, CTEs, designing partition tables, and performance profiling.</p>
+                        <ul class="skill-tags">
+                            <li>PostgreSQL</li>
+                            <li>MySQL</li>
+                            <li>Query Profiling</li>
+                            <li>Indexing</li>
+                            <li>CTEs</li>
+                            <li>ACID</li>
+                        </ul>
+                    </div>
+
+                    <!-- PHP Card -->
+                    <div class="skill-card card-glow-indigo">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>PHP Development</h3>
+                        <p>Building scalable backend structures using Laravel and modern standard PHP. Implementation of robust REST APIs, queue processors, unit testing suites, and securing application layers.</p>
+                        <ul class="skill-tags">
+                            <li>Modern PHP</li>
+                            <li>Laravel</li>
+                            <li>REST APIs</li>
+                            <li>Composer</li>
+                            <li>Unit Testing</li>
+                            <li>OOP Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- JS Card -->
+                    <div class="skill-card card-glow-yellow">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 22 22 22"></polygon>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                                <line x1="12" y1="10" x2="12" y2="14"></line>
+                            </svg>
+                        </div>
+                        <h3>JavaScript Ecosystem</h3>
+                        <p>Structuring high-performance, asynchronous servers with Node.js and Express. Writing clean ES6+ logic on both backend microservices and enhancing frontends with responsive interactive logic.</p>
+                        <ul class="skill-tags">
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>Async/Await</li>
+                            <li>JSON/JWT</li>
+                            <li>REST API</li>
+                            <li>ES6+ JS</li>
+                        </ul>
+                    </div>
+
+                    <!-- DevOps Card -->
+                    <div class="skill-card card-glow-cyan">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                            </svg>
+                        </div>
+                        <h3>Backend Ops & Caching</h3>
+                        <p>Improving system speed using caching engines like Redis, deploying scalable environments through Docker containers, and managing standard Git CI/CD flows.</p>
+                        <ul class="skill-tags">
+                            <li>Docker</li>
+                            <li>Redis Cache</li>
+                            <li>Git Workflows</li>
+                            <li>Linux / Bash</li>
+                            <li>API Gateways</li>
+                            <li>JSON Schema</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SQL Sandbox Section -->
+        <section id="sandbox" class="sandbox-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Interactive DB Playground</span>
+                    <h2 class="section-title">Query Sandbox & Schema Visualizer</h2>
+                    <p class="section-desc">Click tabs to run SQL queries and see real-time backend structures, execution plans, and mock JSON payloads generated live.</p>
+                </div>
+
+                <div class="sandbox-layout">
+                    <!-- Left: Control Panel and Query Terminal -->
+                    <div class="sandbox-panel code-panel">
+                        <div class="panel-header">
+                            <div class="tab-buttons" id="sandbox-tabs">
+                                <button class="tab-btn active" data-tab="query-users">SELECT Users</button>
+                                <button class="tab-btn" data-tab="query-join">EXPLAIN Join</button>
+                                <button class="tab-btn" data-tab="php-api">PHP Laravel Route</button>
+                                <button class="tab-btn" data-tab="node-service">Node.js Middleware</button>
+                            </div>
+                        </div>
+                        <div class="panel-body console-body">
+                            <div class="editor-header">
+                                <span class="editor-lang" id="sandbox-lang-label">SQL</span>
+                                <span class="editor-run-btn" id="run-sandbox-btn">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                    </svg>
+                                    EXECUTE
+                                </span>
+                            </div>
+                            <pre><code id="sandbox-editor-content" class="language-sql">-- Querying users table</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Right: Schema Visualizer and Output -->
+                    <div class="sandbox-panel visual-panel">
+                        <div class="panel-header">
+                            <span class="visual-panel-title">Visual Schema Output</span>
+                        </div>
+                        <div class="panel-body visual-body">
+                            <!-- Visual DB Nodes -->
+                            <div class="db-visualizer" id="db-visualizer">
+                                <div class="db-node node-active" id="node-users">
+                                    <div class="node-title">users (PK)</div>
+                                    <ul class="node-fields">
+                                        <li>id <span class="field-type">INT</span></li>
+                                        <li>name <span class="field-type">VARCHAR</span></li>
+                                        <li>email <span class="field-type">VARCHAR</span></li>
+                                        <li>created_at <span class="field-type">TIMESTAMP</span></li>
+                                    </ul>
+                                </div>
+
+                                <div class="relation-arrow arrow-1">
+                                    <svg width="60" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M0,10 L50,10" stroke-dasharray="3 3"/>
+                                        <polygon points="50,10 42,6 42,14" fill="currentColor"/>
+                                    </svg>
+                                </div>
+
+                                <div class="db-node" id="node-orders">
+                                    <div class="node-title">orders (FK)</div>
+                                    <ul class="node-fields">
+                                        <li>id <span class="field-type">INT</span></li>
+                                        <li>user_id <span class="field-type">INT (FK)</span></li>
+                                        <li>amount <span class="field-type">DECIMAL</span></li>
+                                        <li>status <span class="field-type">VARCHAR</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Execution Logs / Output Console -->
+                            <div class="sandbox-output">
+                                <div class="output-title">Query Results / CLI Output:</div>
+                                <pre><code id="sandbox-output-content" class="output-text">-- Result output will display here when you run code.</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Proof of Work</span>
+                    <h2 class="section-title">Backend Architecture Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-img-placeholder font-mono">&lt;SQL_Tuning_Engine /&gt;</div>
+                        <div class="project-content">
+                            <span class="project-category">SQL / Performance</span>
+                            <h3>SQL Execution Optimizer</h3>
+                            <p>An analyzer tool that parses raw PostgreSQL queries, recommends appropriate B-Tree indexes, flags potential N+1 query patterns, and maps query execution costs visually.</p>
+                            <div class="project-tech">
+                                <span>SQL</span>
+                                <span>PHP (Laravel)</span>
+                                <span>EXPLAIN ANALYZE</span>
+                                <span>AST Parser</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="inline-svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-img-placeholder font-mono">&lt;REST_API_Core /&gt;</div>
+                        <div class="project-content">
+                            <span class="project-category">PHP / Laravel</span>
+                            <h3>E-Commerce Core API Gateway</h3>
+                            <p>Robust microservices API gateway designed for high-concurrency order placement. Uses Redis queues for asynchronous event processing, locking mechanisms to prevent double orders, and is rate-limited to prevent DDoS spikes.</p>
+                            <div class="project-tech">
+                                <span>PHP Laravel</span>
+                                <span>Redis Cache</span>
+                                <span>Docker</span>
+                                <span>RESTful API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="inline-svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-img-placeholder font-mono">&lt;Node_Sync_Monitor /&gt;</div>
+                        <div class="project-content">
+                            <span class="project-category">Node.js / SQL</span>
+                            <h3>SyncMonitor: Real-time DB Replication</h3>
+                            <p>A Node.js asynchronous monitoring agent that hooks into the database binlog (MySQL/PostgreSQL WAL) and replicates database mutations into an analytics warehouse with sub-100ms latency.</p>
+                            <div class="project-tech">
+                                <span>Node.js</span>
+                                <span>JavaScript ES6+</span>
+                                <span>PostgreSQL WAL</span>
+                                <span>Docker</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="inline-svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-subtitle">Get in Touch</span>
+                        <h2 class="section-title">Ready to Optimize Your Database Stack?</h2>
+                        <p class="contact-text">
+                            Whether you need a full schema redesign, slow queries optimized, a high-performance backend API constructed, or a secure server gateway built in PHP/Node.js—let's collaborate.
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>EMAIL ME</span>
+                                    <a href="mailto:nafe.backend@example.com">nafe.backend@example.com</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>LINKEDIN</span>
+                                    <a href="https://linkedin.com/in/muhammad-abdul-nafe-backend" target="_blank" rel="noopener noreferrer">linkedin.com/in/muhammad-abdul-nafe</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-box">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="e.g. john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Project Details / Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Outline your project scope, database issues, or general backend requirements..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                Send Optimized Connection Request
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-copyright">
+                &copy; 2026 Muhammad Abdul Nafe'. All rights reserved. Scaled with &hearts; in SQL & PHP.
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#hero" class="to-top-btn" aria-label="Scroll back to top">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="19" x2="12" y2="5"></line>
+                        <polyline points="5 12 12 5 19 12"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
